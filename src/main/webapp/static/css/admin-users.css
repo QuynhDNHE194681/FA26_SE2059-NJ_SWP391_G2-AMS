@@ -1,0 +1,451 @@
+.user-list-content {
+    width: 100%;
+    max-width: 1400px;
+    padding: 32px;
+    margin: 0 auto;
+}
+
+.breadcrumbs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    color: #78869a;
+    font-size: 13px;
+}
+
+.breadcrumbs a {
+    color: #718096;
+    text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+    color: #2f6be7;
+}
+
+.breadcrumbs span[aria-hidden="true"] {
+    color: #a9b4c2;
+    font-size: 18px;
+}
+
+.user-list-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.user-list-heading h1 {
+    margin: 0;
+    color: #1d2736;
+    font-size: 24px;
+    line-height: 1.25;
+    letter-spacing: -0.03em;
+}
+
+.user-list-heading p {
+    margin: 5px 0 0;
+    color: #7a879b;
+    font-size: 13px;
+}
+
+.create-account-button,
+.filter-submit {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    border: 0;
+    border-radius: 7px;
+    background: #2f6be7;
+    color: #fff;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    padding: 10px 15px;
+}
+
+.create-account-button {
+    box-shadow: 0 3px 8px rgba(47, 107, 231, .2);
+    text-decoration: none;
+}
+
+.user-list-panel {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #dfe7f1;
+    border-radius: 11px;
+    box-shadow: 0 5px 18px rgba(17, 24, 39, .04);
+}
+
+.user-filters {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 15px 17px;
+    border-bottom: 1px solid #e8edf4;
+}
+
+.search-control {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: min(330px, 36%);
+    height: 36px;
+    padding: 0 10px;
+    border: 1px solid #dfe5ed;
+    border-radius: 6px;
+    background: #fff;
+}
+
+.search-control:focus-within {
+    border-color: #8db1fa;
+    box-shadow: 0 0 0 3px rgba(47, 107, 231, .1);
+}
+
+.search-control svg {
+    width: 16px;
+    height: 16px;
+    flex: none;
+    color: #8290a3;
+}
+
+.search-control input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #263449;
+    font: inherit;
+    font-size: 12px;
+}
+
+.search-control input::placeholder {
+    color: #99a4b3;
+}
+
+.filter-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #526075;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.filter-control select {
+    min-width: 104px;
+    height: 36px;
+    padding: 0 27px 0 10px;
+    border: 1px solid #dfe5ed;
+    border-radius: 6px;
+    color: #364458;
+    background: #fff;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.filter-submit {
+    height: 36px;
+    padding: 0 13px;
+    cursor: pointer;
+}
+
+.filter-submit:hover,
+.create-account-button:hover {
+    background: #2359c8;
+    color: #fff;
+}
+
+.user-table-scroll {
+    overflow-x: auto;
+}
+
+.user-table {
+    width: 100%;
+    min-width: 800px;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.user-table th {
+    padding: 11px 13px;
+    border-bottom: 1px solid #e4eaf2;
+    background: #f5f8fc;
+    color: #58667a;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.user-table td {
+    padding: 10px 13px;
+    border-bottom: 1px solid #edf1f6;
+    color: #425168;
+    white-space: nowrap;
+}
+
+.user-table tbody tr:hover td {
+    background: #fbfcfe;
+}
+
+.user-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.user-table .account-id,
+.user-table .date-cell {
+    color: #75839a;
+    font-variant-numeric: tabular-nums;
+}
+
+.user-table .username-cell {
+    color: #263449;
+    font-weight: 600;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 21px;
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.status-badge.active {
+    background: #def7ec;
+    color: #168354;
+}
+
+.status-badge.inactive,
+.status-badge.locked {
+    background: #fee8e8;
+    color: #bb4141;
+}
+
+.status-badge.pending {
+    background: #fff3d8;
+    color: #a66b00;
+}
+
+.account-actions {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.status-action-form,
+.user-list-logout {
+    display: inline-flex;
+    margin: 0;
+}
+
+.user-list-logout .admin-logout {
+    font: inherit;
+    background: transparent;
+    cursor: pointer;
+}
+
+.action-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 25px;
+    padding: 3px 9px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    background: transparent;
+    font: inherit;
+    font-size: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.action-button.view {
+    border-color: #dbe7fb;
+    background: #f0f5ff;
+    color: #2861c3;
+}
+
+.action-button.view:hover {
+    background: #e4edff;
+}
+
+.action-button.edit {
+    border-color: #d9e9df;
+    background: #f0faf4;
+    color: #24734b;
+}
+
+.action-button.edit:hover {
+    background: #e3f5ea;
+}
+
+.action-button.disable {
+    border-color: #f4dddd;
+    background: #fff1f1;
+    color: #bd4b4b;
+}
+
+.action-button.enable {
+    border-color: #d7efe4;
+    background: #effaf5;
+    color: #208653;
+}
+
+.action-button.disable:hover,
+.action-button.enable:hover {
+    filter: brightness(.97);
+}
+
+.action-button.edit:disabled {
+    border-color: #e3e8ef;
+    background: #f7f8fa;
+    color: #9aa5b3;
+    cursor: not-allowed;
+}
+
+.status-action-placeholder {
+    padding: 0 8px;
+    color: #9aa5b3;
+}
+
+.empty-users {
+    height: 100px;
+    color: #77859a !important;
+    text-align: center;
+}
+
+.user-list-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 16px;
+    border-top: 1px solid #e8edf4;
+    color: #75839a;
+    font-size: 11px;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.page-number,
+.page-control {
+    display: grid;
+    place-items: center;
+    width: 25px;
+    height: 25px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    color: #617087;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.page-number:hover,
+.page-control:not(.disabled):hover {
+    border-color: #dce5f2;
+    background: #f6f9fd;
+}
+
+.page-number.current {
+    border-color: #2f6be7;
+    background: #2f6be7;
+    color: #fff;
+}
+
+.page-control {
+    font-size: 17px;
+}
+
+.page-control.disabled {
+    color: #c1c9d4;
+    cursor: default;
+}
+
+.user-alert {
+    margin: 0 0 14px;
+    padding: 10px 13px;
+    border: 1px solid;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.user-alert.success {
+    border-color: #b8e8d0;
+    background: #edfaf3;
+    color: #16764b;
+}
+
+.user-alert.error {
+    border-color: #f2caca;
+    background: #fff2f2;
+    color: #a73737;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 840px) {
+    .user-list-content {
+        padding: 18px;
+    }
+
+    .user-filters {
+        flex-wrap: wrap;
+    }
+
+    .search-control {
+        width: 100%;
+    }
+}
+
+/* Keep the account tools visually aligned with the shared admin shell. */
+.user-list-heading h1 { color: #0f172a; font-size: 26px; font-weight: 800; }
+.user-list-heading p { color: #64748b; font-size: 14px; }
+.breadcrumbs { color: #64748b; }
+.user-list-panel { border-radius: 14px; box-shadow: 0 4px 12px rgba(15, 23, 42, .04); }
+.create-account-button, .filter-submit { border-radius: 8px; background: #2563eb; }
+.user-table th { background: #f8fafc; }
+
+@media (max-width: 840px) {
+    .user-list-content { padding: 24px 20px 32px; }
+}
+
+@media (max-width: 560px) {
+    .user-list-content { padding: 20px 14px 28px; }
+}
+
+@media (max-width: 560px) {
+    .user-list-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .user-list-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

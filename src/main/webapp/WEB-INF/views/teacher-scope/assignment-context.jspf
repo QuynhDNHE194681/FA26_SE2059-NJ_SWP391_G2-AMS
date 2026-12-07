@@ -1,0 +1,33 @@
+<%@ page pageEncoding="UTF-8" %>
+<div class="ts-context content-card">
+    <div>
+        <span class="ts-eyebrow">ASSIGNMENT #ASM${assignment.assignment_id}</span>
+        <h2><c:out value="${assignment.title}"/></h2>
+        <p><c:out value="${assignment.class_code}"/> · <c:out value="${assignment.class_name}"/></p>
+        <p><c:out value="${assignment.subject_code}"/> · <c:out value="${assignment.subject_name}"/></p>
+    </div>
+    <dl class="ts-dates">
+        <div>
+            <dt>Starts</dt>
+            <dd>
+                <fmt:formatDate value="${assignment.start_date}" pattern="dd/MM/yyyy HH:mm" />
+            </dd>
+        </div>
+        <div>
+            <dt>Due</dt>
+            <dd>
+                <fmt:formatDate value="${assignment.due_date}" pattern="dd/MM/yyyy HH:mm" />
+            </dd>
+        </div>
+        <div>
+            <dt>Status</dt>
+            <dd><c:out value="${assignment.status}"/></dd>
+        </div>
+    </dl>
+</div>
+<c:if test="${not empty success}">
+    <div class="ts-notice ts-success" role="status"><c:out value="${success}"/></div>
+</c:if>
+<c:if test="${not empty formError}">
+    <div class="ts-notice ts-error" role="alert"><c:out value="${formError}"/></div>
+</c:if>

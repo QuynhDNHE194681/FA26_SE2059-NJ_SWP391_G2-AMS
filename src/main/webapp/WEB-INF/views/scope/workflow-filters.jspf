@@ -1,0 +1,24 @@
+<form class="content-card workflow-filters" method="get" action="${pageContext.request.contextPath}${workflowPath}">
+    <label>Class
+        <select name="classId" onchange="this.form.querySelector('[name=subjectId]').value='';this.form.submit()">
+            <option value="">Select a class</option>
+            <c:forEach var="item" items="${workflowClasses}">
+                <option value="${item.id}" ${selectedClassId==item.id ? 'selected' : '' }><c:out value="${item.code}"/> —
+                    <c:out value="${item.name}"/></option>
+            </c:forEach>
+        </select>
+    </label>
+    <c:if test="${workflowPath ne '/student/time-logs'}">
+        <label>Subject
+            <select name="subjectId" onchange="this.form.submit()" ${empty selectedClassId ? 'disabled' : '' }>
+                <option value="">Select a subject</option>
+                <c:forEach var="item" items="${workflowSubjects}">
+                    <option value="${item.id}" ${selectedSubjectId==item.id ? 'selected' : '' }><c:out value="${item.code}"/> —
+                        <c:out value="${item.name}"/></option>
+                </c:forEach>
+            </select>
+        </label>
+    </c:if>
+    <c:if test="${workflowPath eq '/student/time-logs'}"><input type="hidden" name="subjectId" value=""></c:if>
+    <button class="btn btn-secondary" type="submit">Apply</button>
+</form>

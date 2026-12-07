@@ -1,0 +1,37 @@
+<%@ page pageEncoding="UTF-8" %>
+<form id="expert-filters" class="expert-filters" method="get">
+    <div class="expert-filter-label">
+        <svg class="expert-icon" aria-hidden="true">
+            <use href="#ex-home" />
+        </svg>
+        <div><strong>
+                <c:choose>
+                    <c:when test="${templateLibrary}">Template filters</c:when>
+                    <c:otherwise>Overview filters</c:otherwise>
+                </c:choose>
+            </strong><small>Select a semester, then a subject</small></div>
+    </div>
+    <div class="expert-filter-field"><label for="expert-semester">Semester</label>
+        <select id="expert-semester" name="semesterId" <c:if test="${empty dashboard.semesters}">disabled</c:if>>
+            <c:if test="${empty dashboard.semesters}">
+                <option>No semesters available</option>
+            </c:if>
+            <c:forEach var="semester" items="${dashboard.semesters}">
+                <option value="${semester.id}" <c:if test="${semester.id == dashboard.semesterId}">selected</c:if>
+                    ><c:out
+                                        value="${semester.name}"/></option>
+            </c:forEach>
+        </select>
+    </div>
+    <div class="expert-filter-field subject"><label for="expert-subject">Assigned subject</label>
+        <select id="expert-subject" name="subjectId" <c:if test="${empty dashboard.subjects}">disabled</c:if>>
+            <option value="">All assigned subjects</option>
+            <c:forEach var="subject" items="${dashboard.subjects}">
+                <option value="${subject.id}" <c:if test="${subject.id == dashboard.subjectId}">selected</c:if>
+                    ><c:out
+                                        value="${subject.code}"/> &#8212; <c:out value="${subject.name}"/></option>
+            </c:forEach>
+        </select>
+    </div>
+    <button class="expert-button" type="submit">Apply</button>
+</form>

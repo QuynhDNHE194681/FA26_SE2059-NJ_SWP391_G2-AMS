@@ -1,0 +1,13 @@
+<%--
+  Hiển thị thanh đầu trang chung cho đăng nhập, đăng ký và xác minh.
+
+  liên kết logo về trang chủ và hiển thị các mục điều hướng của AMS.
+--%>
+<header class="topbar">
+    <a class="logo" href="${pageContext.request.contextPath}/">AMS</a>
+    <nav aria-label="Main navigation">
+        <span>Platform</span>
+        <span>Resources</span>
+        <span>Help &amp; Support</span>
+    </nav>
+</header>

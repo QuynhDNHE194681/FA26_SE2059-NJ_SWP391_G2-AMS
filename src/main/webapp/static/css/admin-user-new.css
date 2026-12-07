@@ -1,0 +1,153 @@
+.new-user-panel {
+    overflow: hidden;
+    max-width: 1040px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, .07);
+}
+
+.new-user-form {
+    padding: 32px;
+}
+
+.new-user-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 30px;
+}
+
+.new-user-column + .new-user-column {
+    padding-left: 30px;
+    border-left: 1px solid #edf1f6;
+}
+
+.new-user-column {
+    display: grid;
+    gap: 21px;
+    min-width: 0;
+}
+
+.new-user-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.new-user-field label {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.new-user-field label span {
+    color: #d34a4a;
+}
+
+.new-user-field input,
+.new-user-field select {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 13px;
+    border: 1px solid #d8e0ea;
+    border-radius: 9px;
+    outline: 0;
+    background: #fff;
+    color: #1e293b;
+    font: inherit;
+    font-size: 13px;
+    transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+.new-user-field input::placeholder {
+    color: #9aa5b3;
+}
+
+.new-user-field input:focus,
+.new-user-field select:focus {
+    border-color: #4f83f1;
+    box-shadow: 0 0 0 4px rgba(47, 107, 231, .12);
+}
+
+.new-user-field small {
+    color: #8290a3;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.new-user-notice {
+    margin-top: 26px;
+    padding: 14px 16px;
+    border: 1px solid #dbeafe;
+    border-radius: 10px;
+    background: #f5f9ff;
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.new-user-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #edf1f6;
+}
+
+.new-user-cancel,
+.new-user-submit {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 42px;
+    padding: 0 19px;
+    border: 1px solid #dce3ec;
+    border-radius: 9px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 650;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.new-user-cancel {
+    background: #fff;
+    color: #526075;
+}
+
+.new-user-cancel:hover {
+    background: #f7f9fc;
+}
+
+.new-user-submit {
+    border-color: #2f6be7;
+    background: #2f6be7;
+    color: #fff;
+    box-shadow: 0 3px 8px rgba(47, 107, 231, .2);
+}
+
+.new-user-submit:hover {
+    background: #2359c8;
+}
+
+@media (max-width: 640px) {
+    .new-user-form {
+        padding: 18px;
+    }
+
+    .new-user-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .new-user-column + .new-user-column {
+        padding: 18px 0 0;
+        border-top: 1px solid #edf1f6;
+        border-left: 0;
+    }
+}

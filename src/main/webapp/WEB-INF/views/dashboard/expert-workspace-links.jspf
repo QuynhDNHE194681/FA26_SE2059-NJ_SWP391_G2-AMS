@@ -1,0 +1,19 @@
+<%-- Liên kết Dashboard và Manage templates dùng chung cho sidebar trên các trang Expert. --%>
+<a href="${pageContext.request.contextPath}/expert/dashboard"
+    class="nav-item ${expertActivePage == 'dashboard' ? 'active' : ''}"
+    aria-current="${expertActivePage == 'dashboard' ? 'page' : 'false'}">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" />
+    </svg>
+    <span>Dashboard</span>
+</a>
+<a href="${pageContext.request.contextPath}/expert/templates"
+    class="nav-item ${expertActivePage == 'templates' ? 'active' : ''}"
+    aria-current="${expertActivePage == 'templates' ? 'page' : 'false'}">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
+        <path d="M14 3H5v18h14V8l-5-5ZM14 3v6h5M8 13h8M8 17h6" />
+    </svg>
+    <span>Manage templates</span>
+</a>

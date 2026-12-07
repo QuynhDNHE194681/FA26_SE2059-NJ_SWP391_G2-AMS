@@ -1,0 +1,39 @@
+.general-settings-form {
+    color-scheme: light;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 24px 22px 18px;
+    border: 1px solid #dfe7f1;
+    border-radius: 18px;
+    background: #ffffff;
+    color: #2563eb;
+    font-size: 14px;
+}
+.general-card-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 18px; }
+.general-card-heading h2 { margin: 0 0 7px; color: #1e293b; font-size: 22px; font-weight: 700; letter-spacing: -.03em; }
+.general-card-heading p, .general-setting-row p, .general-email-row p { margin: 0; color: #64748b; font-size: 13px; line-height: 1.6; }
+.general-card-heading > svg { flex: none; color: #64748b; }
+.general-setting-row { padding: 26px 0; border-bottom: 1px solid #edf1f6; }
+.general-card-heading + .general-setting-row { padding-top: 0; }
+.general-setting-row > label { display: block; margin-bottom: 8px; color: #334155; font-size: 15px; font-weight: 600; }
+.general-select-wrap { position: relative; margin-bottom: 7px; }
+.general-select-wrap::after { position: absolute; top: 19px; right: 23px; width: 8px; height: 8px; border-right: 1.5px solid #8290a5; border-bottom: 1.5px solid #8290a5; transform: rotate(45deg); content: ''; pointer-events: none; }
+.general-select-wrap select { appearance: none; box-sizing: border-box; width: 100%; min-height: 50px; padding: 12px 52px 12px 21px; border: 1px solid #dfe7f1; border-radius: 999px; background: #ffffff; color: #334155; font: inherit; font-size: 15px; cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+.general-select-wrap select:hover { border-color: #a9bdd8; }
+.general-select-wrap select:focus-visible { outline: none; border-color: #009dff; box-shadow: 0 0 0 1px #009dff; }
+.general-email-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 29px 0; border-bottom: 1px solid #dfe7f1; }
+.general-email-row label { display: block; margin-bottom: 6px; color: #1e293b; font-size: 16px; font-weight: 600; cursor: pointer; }
+.general-email-row input { appearance: none; position: relative; box-sizing: border-box; width: 24px; height: 24px; flex: 0 0 24px; margin: 0; border: 1.5px solid #a9b8ca; border-radius: 50%; background: transparent; cursor: pointer; }
+.general-email-row input:checked { border-color: #2563eb; background: #2563eb; }
+.general-email-row input:checked::after { position: absolute; top: 4px; left: 7px; width: 6px; height: 10px; border-right: 2.5px solid #ffffff; border-bottom: 2.5px solid #ffffff; transform: rotate(45deg); content: ''; }
+.general-card-footer { display: flex; justify-content: flex-end; padding-top: 24px; }
+.general-save-button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 11px 20px; border: 1px solid #2563eb; border-radius: 999px; background: #2563eb; color: #ffffff; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: background .15s; }
+.general-save-button:hover { border-color: #1d4ed8; background: #1d4ed8; }
+.general-save-button:focus-visible, .general-email-row input:focus-visible { outline: 2px solid #009dff; outline-offset: 4px; }
+@media (max-width: 560px) {
+    .general-settings-form { padding: 22px 17px 18px; border-radius: 14px; }
+    .general-card-heading h2 { font-size: 20px; }
+    .general-setting-row { padding: 22px 0; }
+    .general-setting-row > label { font-size: 14px; }
+    .general-card-heading p, .general-setting-row p, .general-email-row p { font-size: 12px; }
+}

@@ -1,0 +1,144 @@
+/*
+ * Định dạng trang đăng nhập theo mẫu thẻ AMS màu xanh.
+ *
+ * Các quy tắc tạo thẻ, ô nhập, nút và liên kết; phần logo và tab dùng chung với register.css.
+ */
+.login-card {
+    width: calc(100% - 24px);
+    max-width: 376px;
+    margin: 20px auto 36px;
+    overflow: hidden;
+    border: 1px solid #dfe5ee;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px #152b4a16;
+}
+
+.login-card .signup-brand {
+    padding: 30px 20px 28px;
+}
+
+.login-card .signup-tabs {
+    margin: 0 34px;
+}
+
+.login-card .signup-tabs > .active {
+    color: #2861ea;
+    border-bottom: 2px solid #2861ea;
+}
+
+.login-content {
+    padding: 19px 34px 27px;
+}
+
+.login-content label {
+    margin: 0 0 7px;
+    color: #17325c;
+    font-size: 10px;
+}
+
+.login-content input:not([type="hidden"]) {
+    height: 37px;
+    padding: 9px 11px;
+    border: 1px solid #cbd7e9;
+    border-radius: 5px;
+    color: #17325c;
+    font-size: 11px;
+}
+
+.login-content input::placeholder {
+    color: #9aacc6;
+}
+
+.login-content .password {
+    margin-top: 0;
+}
+
+.login-content label[for="password"] {
+    margin-top: 15px;
+}
+
+.login-content .password button {
+    height: 37px;
+    color: #8aa0c1;
+}
+
+.login-content .primary {
+    height: 36px;
+    margin-top: 16px;
+    border-radius: 5px;
+    background: #2861ea;
+    font-size: 11px;
+}
+
+.login-content .primary:hover {
+    background: #1d50cd;
+}
+
+.login-content .alert {
+    margin: 0 0 14px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+.auth-divider {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 22px 0 17px;
+    color: #93a7c6;
+    font-size: 10px;
+    text-align: center;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: "";
+    flex: 1;
+    border-top: 1px solid #e1e8f2;
+}
+
+.google-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    height: 36px;
+    border: 1px solid #cbd7e9;
+    border-radius: 5px;
+    background: #fff;
+    color: #17325c;
+    font:
+        700 10px Arial,
+        Helvetica,
+        sans-serif;
+}
+
+.google-mark {
+    color: #2861ea;
+    font-size: 15px;
+    font-weight: 900;
+}
+
+.login-links {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 19px;
+    font-size: 10px;
+}
+
+.login-links a {
+    color: #2861ea;
+    text-decoration: none;
+}
+
+@media (max-width: 400px) {
+    .login-card .signup-tabs {
+        margin: 0 22px;
+    }
+
+    .login-content {
+        padding: 19px 22px 25px;
+    }
+}
