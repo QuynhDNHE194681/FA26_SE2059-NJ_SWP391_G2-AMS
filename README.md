@@ -1,4 +1,4 @@
-# AMS – Hệ thống quản lý bài tập nhóm
+# AMS – Hệ thống quản lý bài tập nhóm - Dự án nhóm môn SWP391
 
 Ứng dụng web hỗ trợ giảng viên, chuyên gia môn học và sinh viên quản lý lớp, nhóm, bài tập, nộp bài và chấm điểm theo rubric. Đồ án nhóm môn SWP391 (Fall 2026).
 
